@@ -1,0 +1,36 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:cactus_flower": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 3259,
+      "minecraft:walk_one_cm": 1388,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 140,
+      "minecraft:play_time": 3259,
+      "minecraft:jump": 67,
+      "minecraft:time_since_death": 3259,
+      "minecraft:drop": 7,
+      "minecraft:sprint_one_cm": 3709,
+      "minecraft:fall_one_cm": 4300,
+      "minecraft:total_world_time": 3259,
+      "minecraft:fly_one_cm": 57638,
+      "minecraft:crouch_one_cm": 39,
+      "minecraft:sneak_time": 38
+    },
+    "minecraft:mined": {
+      "minecraft:cactus_flower": 1,
+      "minecraft:short_dry_grass": 1,
+      "minecraft:dead_bush": 11
+    },
+    "minecraft:picked_up": {
+      "minecraft:cactus_flower": 1,
+      "minecraft:stick": 7
+    },
+    "minecraft:dropped": {
+      "minecraft:stick": 7
+    }
+  },
+  "DataVersion": 4790
+}

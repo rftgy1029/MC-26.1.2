@@ -1,0 +1,225 @@
+[00:00:25] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1174 -57 630
+[00:00:56] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1128 -49 589 1174 -57 630 minecraft:air
+[00:00:56] [Server thread/INFO]: [SCATTER2172: Successfully filled 5583 block(s)]
+[00:01:20] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1171 -47 630
+[00:01:30] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:01:33] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:01:40] [Server thread/INFO]: [Elif_918: Set own game mode to Spectator Mode]
+[00:01:41] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:01:45] [Server thread/INFO]: [Elif_918: Set own game mode to Spectator Mode]
+[00:01:46] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1128 -40 589 1171 -47 630 minecraft:deepslate
+[00:01:46] [Server thread/INFO]: [SCATTER2172: Successfully filled 2710 block(s)]
+[00:01:46] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:01:49] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:01:53] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:03:08] [Server thread/INFO]: JCY0163 issued server command: /kill @e[type=!minecraft:player]
+[00:03:08] [Server thread/INFO]: [JCY0163: Killed 169 entities]
+[00:03:42] [Server thread/INFO]: SCATTER2172 issued server command: /give @p diamond_sword[enchantments={"sharpness":255,"smite":255,"bane_of_arthropods":255,"knockback":255,"fire_aspect":255,"sweeping_edge":255,"unbreaking":255}]
+[00:03:42] [Server thread/INFO]: [SCATTER2172: Gave 1 [Diamond Sword] to SCATTER2172]
+[00:03:43] [Server thread/INFO]: [zephyer241800: Set own game mode to Spectator Mode]
+[00:03:57] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1130 -59 596
+[00:04:13] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1174 -58 630 1130 -59 596 air
+[00:04:13] [Server thread/INFO]: [SCATTER2172: Successfully filled 1610 block(s)]
+[00:04:18] [Server thread/INFO]: zephyer241800 issued server command: /tp SCATTER2172
+[00:04:18] [Server thread/INFO]: [zephyer241800: Teleported zephyer241800 to SCATTER2172]
+[00:04:20] [Server thread/INFO]: [zephyer241800: Set own game mode to Creative Mode]
+[00:05:36] [Server thread/INFO]: SCATTER2172 has made the advancement [Acquire Hardware]
+[00:05:51] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:05:53] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:05:56] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:06:12] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:06:29] [Server thread/INFO]: Elif_918 lost connection: Disconnected
+[00:06:29] [Server thread/INFO]: Elif_918 left the game
+[00:08:11] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1129 -60 589
+[00:08:35] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1175 -58 630 1129 -58 589 minecraft:polished_diorite
+[00:08:35] [Server thread/INFO]: [SCATTER2172: Successfully filled 1974 block(s)]
+[00:09:08] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:09:14] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:09:31] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1174 -60 630 1129 -60 589 air
+[00:09:31] [Server thread/INFO]: [SCATTER2172: Successfully filled 1932 block(s)]
+[00:09:56] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1129 -58 589 1173 -58 630 air
+[00:09:56] [Server thread/INFO]: [SCATTER2172: Successfully filled 1890 block(s)]
+[00:10:09] [Async Chat Thread - #11/INFO]: <JCY0163> 제피르
+[00:10:21] [Async Chat Thread - #11/INFO]: <JCY0163> 제피르 마이크 안들려
+[00:10:26] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1129 -60 -589 ~ ~ ~ minecraft:polished_diorite
+[00:11:05] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1174 -60 627 1129 -60 589 minecraft:polished_diorite
+[00:11:05] [Server thread/INFO]: [SCATTER2172: Successfully filled 1794 block(s)]
+[00:12:47] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1175 -49 630
+[00:12:48] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:12:52] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:13:10] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1175 -58 590 1175 -49 630 minecraft:polished_diorite
+[00:13:10] [Server thread/INFO]: [SCATTER2172: Successfully filled 367 block(s)]
+[00:13:44] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1173 -58 631
+[00:14:15] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1128 -49 631 1173 -58 631 minecraft:polished_diorite
+[00:14:15] [Server thread/INFO]: [SCATTER2172: Successfully filled 459 block(s)]
+[00:14:15] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:14:19] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:14:48] [User Authenticator #5/INFO]: UUID of player Elif_918 is 781ff93d-4d9b-409d-b0b8-09903a87b85e
+[00:14:50] [Server thread/INFO]: Elif_918 joined the game
+[00:14:50] [Server thread/INFO]: Elif_918[/127.55.148.247:57325] logged in with entity id 8792 at ([minecraft:overworld]1148.474588284431, -56.0, 564.6999999880791)
+[00:15:05] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1127 -59 629
+[00:15:46] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1128 -49 589 1127 -60 629 minecraft:polished_diorite
+[00:15:46] [Server thread/INFO]: [SCATTER2172: Successfully filled 970 block(s)]
+[00:15:47] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:15:56] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:16:08] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:16:31] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:16:41] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1174 -49 589
+[00:16:41] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:16:47] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:17:15] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1129 -48 630 1129 -48 589 minecraft:polished_diorite
+[00:17:15] [Server thread/INFO]: [SCATTER2172: Successfully filled 41 block(s)]
+[00:17:15] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:17:21] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:18:05] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1130 -46 630 1174 -46 589 minecraft:polished_diorite
+[00:18:05] [Server thread/INFO]: [SCATTER2172: Successfully filled 1889 block(s)]
+[00:18:27] [Server thread/INFO]: [Elif_918: Set own game mode to Spectator Mode]
+[00:18:29] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:18:33] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1130 -48 630 1174 -48 589 minecraft:polished_diorite
+[00:18:33] [Server thread/INFO]: [SCATTER2172: Successfully filled 1890 block(s)]
+[00:18:33] [Server thread/INFO]: [Elif_918: Set own game mode to Spectator Mode]
+[00:18:34] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:18:35] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:18:44] [Server thread/INFO]: [Elif_918: Set own game mode to Spectator Mode]
+[00:18:47] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:18:50] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1178 -38 634
+[00:18:51] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:18:56] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:18:58] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:19:15] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1122 -11 578 1178 -38 634 minecraft:deepslate
+[00:19:17] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:19:18] [Server thread/INFO]: Elif_918 issued server command: /tp SCATTER2172 Elif_918
+[00:19:18] [Server thread/INFO]: [Elif_918: Teleported SCATTER2172 to Elif_918]
+[00:19:20] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:19:40] [Server thread/INFO]: SCATTER2172 issued server command: /gamemode survival Elif_918
+[00:19:40] [Server thread/INFO]: [SCATTER2172: Set Elif_918's game mode to Survival Mode]
+[00:19:41] [Server thread/INFO]: Elif_918 was slain by SCATTER2172
+[00:19:53] [Server thread/INFO]: Elif_918 issued server command: /tp JCY0163
+[00:19:53] [Server thread/INFO]: [Elif_918: Teleported Elif_918 to JCY0163]
+[00:20:02] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1174 -58 587
+[00:20:06] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:20:13] [Async Chat Thread - #14/INFO]: <Elif_918> ~
+[00:20:17] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:20:51] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1145 -47 583 1174 -595 587 minecraft:polished_diorite
+[00:20:52] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:20:56] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:21:13] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1145 -47 583 1174 -58 587 minecraft:polished_diorite
+[00:21:13] [Server thread/INFO]: [SCATTER2172: Successfully filled 1800 block(s)]
+[00:21:14] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:21:19] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:21:23] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:21:59] [Async Chat Thread - #17/INFO]: <JCY0163> ' `
+[00:23:00] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1148 -49 588
+[00:23:01] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:23:03] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:23:24] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1173 -58 588 1148 -49 588 minecraft:polished_diorite
+[00:23:24] [Server thread/INFO]: [SCATTER2172: Successfully filled 245 block(s)]
+[00:23:31] [Async Chat Thread - #18/INFO]: <Elif_918> 1156 -59 580
+[00:23:43] [Server thread/INFO]: Elif_918 issued server command: /fill ~ ~ ~ 1156 -59 580
+[00:23:53] [Server thread/INFO]: Elif_918 issued server command: /fill ~ ~ ~ 1156 -59 580 air
+[00:23:53] [Server thread/INFO]: [Elif_918: Successfully filled 96 block(s)]
+[00:23:56] [Async Chat Thread - #19/INFO]: <JCY0163> 1133 -50 559
+[00:24:01] [Server thread/INFO]: SCATTER2172 issued server command: /difficulty peaceful
+[00:24:01] [Server thread/INFO]: [SCATTER2172: The difficulty has been set to Peaceful]
+[00:24:08] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:24:14] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:24:31] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1148 -59 564
+[00:24:32] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:24:37] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:25:02] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1155 -60 580 1148 -59 564 minecraft:polished_diorite
+[00:25:02] [Server thread/INFO]: [SCATTER2172: Successfully filled 254 block(s)]
+[00:25:22] [Server thread/INFO]: SCATTER2172 issued server command: /fill 1155 -59 579 1148 -59 564 air
+[00:25:22] [Server thread/INFO]: [SCATTER2172: Successfully filled 128 block(s)]
+[00:25:25] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:25:30] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:25:50] [Server thread/INFO]: JCY0163 issued server command: /fill 1133 -50 559 ~ ~ ~ air
+[00:25:50] [Server thread/INFO]: [JCY0163: Successfully filled 5367 block(s)]
+[00:25:53] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:25:54] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:26:53] [Server thread/INFO]: Elif_918 issued server command: /effect clear Elif_918
+[00:28:47] [Async Chat Thread - #20/INFO]: <Elif_918> 키면 공월?
+[00:28:55] [Async Chat Thread - #20/INFO]: <Elif_918> ㅠㅠㅠㅠ
+[00:28:56] [Server thread/INFO]: [SCATTER2172: Set own game mode to Spectator Mode]
+[00:29:01] [Server thread/INFO]: [Elif_918: Set own game mode to Spectator Mode]
+[00:29:01] [Server thread/INFO]: [SCATTER2172: Set own game mode to Creative Mode]
+[00:29:04] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:30:04] [Async Chat Thread - #22/INFO]: <Elif_918> 1147 -59 580
+[00:30:25] [Server thread/INFO]: Elif_918 issued server command: /fillbiome ~ ~1 ~ 1147 -59 580 minecraft:warm_ocean
+[00:30:26] [Server thread/INFO]: [Elif_918: 40 biome entry/entries set between 1144, -60, 564 and 1156, -56, 580]
+[00:30:28] [Server thread/INFO]: [Elif_918: Set own game mode to Spectator Mode]
+[00:30:38] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:30:57] [Server thread/INFO]: [Elif_918: Set own game mode to Spectator Mode]
+[00:31:01] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:31:56] [Server thread/INFO]: JCY0163 has made the advancement [Hot Stuff]
+[00:32:50] [Server thread/INFO]: Elif_918 issued server command: /fillbiome ~ ~1 ~ 1147 -59 580 minecraft:lukewarm_ocean
+[00:32:50] [Server thread/INFO]: [Elif_918: 40 biome entry/entries set between 1144, -60, 564 and 1156, -56, 580]
+[00:38:43] [Async Chat Thread - #24/INFO]: <Elif_918> 무-시
+[00:38:51] [Async Chat Thread - #24/INFO]: <Elif_918> ㅋㅋㅋㅋㅋㅋㅋㅋㅋ
+[00:38:53] [Async Chat Thread - #25/INFO]: <Elif_918> 먼데
+[00:39:03] [Async Chat Thread - #25/INFO]: <Elif_918> 그래야지
+[00:39:12] [Async Chat Thread - #25/INFO]: <JCY0163> 공월 안사준다
+[00:39:12] [Async Chat Thread - #25/INFO]: <Elif_918> 얼마나 감사해
+[00:39:15] [Async Chat Thread - #25/INFO]: <Elif_918> 죄송
+[00:41:06] [Server thread/INFO]: [Elif_918: Set own game mode to Spectator Mode]
+[00:41:08] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:41:10] [Server thread/INFO]: [Elif_918: Set own game mode to Spectator Mode]
+[00:41:12] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:41:15] [Server thread/INFO]: [Elif_918: Set own game mode to Spectator Mode]
+[00:41:18] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:45:08] [Server thread/INFO]: [Elif_918: Set own game mode to Spectator Mode]
+[00:45:10] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:45:14] [Server thread/INFO]: [Elif_918: Set own game mode to Spectator Mode]
+[00:45:16] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:47:10] [Server thread/INFO]: [Elif_918: Set own game mode to Spectator Mode]
+[00:47:12] [Server thread/INFO]: [Elif_918: Set own game mode to Creative Mode]
+[00:49:18] [Async Chat Thread - #26/INFO]: <Elif_918> 다시 봐봐
+[00:49:29] [Async Chat Thread - #26/INFO]: <Elif_918> 쌰갈
+[00:51:51] [Server thread/INFO]: Elif_918 issued server command: /tp JCY0163
+[00:51:51] [Server thread/INFO]: [Elif_918: Teleported Elif_918 to JCY0163]
+[00:51:58] [Async Chat Thread - #29/INFO]: <Elif_918> 너꺼
+[00:52:01] [Async Chat Thread - #28/INFO]: <Elif_918> 좆간진데
+[00:52:07] [Async Chat Thread - #29/INFO]: <Elif_918> 셰이더끼고 보나ㅣ까
+[00:52:15] [Async Chat Thread - #29/INFO]: <Elif_918> ㅅㅂ
+[00:52:29] [Async Chat Thread - #29/INFO]: <Elif_918> gmdmt
+[00:52:32] [Async Chat Thread - #29/INFO]: <Elif_918> 흐읏
+[00:55:28] [Server thread/INFO]: Elif_918 lost connection: Disconnected
+[00:55:28] [Server thread/INFO]: Elif_918 left the game
+[00:58:09] [Server thread/INFO]: zephyer241800 lost connection: Disconnected
+[00:58:09] [Server thread/INFO]: zephyer241800 left the game
+[00:58:14] [Server thread/INFO]: JCY0163 lost connection: Disconnected
+[00:58:15] [Server thread/INFO]: JCY0163 left the game
+[00:58:21] [Server thread/INFO]: Stopping the server
+[00:58:21] [Server thread/INFO]: Stopping server
+[00:58:21] [Server thread/INFO]: Saving players
+[00:58:21] [Server thread/INFO]: SCATTER2172 lost connection: Server closed
+[00:58:21] [Server thread/INFO]: SCATTER2172 left the game
+[00:58:22] [Server thread/INFO]: Saving worlds
+[00:58:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Saved 39 block chunks, 124 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.26s
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[00:58:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[00:58:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+[00:58:22] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+[00:58:22] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[00:58:22] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[00:58:22] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[00:58:22] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[00:58:22] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[00:58:22] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[00:58:22] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[00:58:22] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

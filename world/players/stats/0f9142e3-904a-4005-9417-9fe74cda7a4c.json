@@ -1,0 +1,85 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:lime_bed": 1,
+      "minecraft:azalea_leaves": 2,
+      "minecraft:andesite": 3,
+      "minecraft:coal_ore": 9,
+      "minecraft:hay_block": 32,
+      "minecraft:sugar_cane": 10,
+      "minecraft:sand": 1,
+      "minecraft:cyan_bed": 2,
+      "minecraft:crafting_table": 3,
+      "minecraft:composter": 1,
+      "minecraft:oak_log": 4,
+      "minecraft:dead_bush": 6,
+      "minecraft:stone": 25
+    },
+    "minecraft:used": {
+      "minecraft:stone_axe": 3,
+      "minecraft:sand": 1,
+      "minecraft:wooden_axe": 3,
+      "minecraft:crafting_table": 2,
+      "minecraft:wooden_pickaxe": 3,
+      "minecraft:lime_bed": 1,
+      "minecraft:stone_pickaxe": 34,
+      "minecraft:bread": 3,
+      "minecraft:cobblestone": 6
+    },
+    "minecraft:dropped": {
+      "minecraft:andesite": 3,
+      "minecraft:wheat": 1
+    },
+    "minecraft:crafted": {
+      "minecraft:furnace": 1,
+      "minecraft:stick": 4,
+      "minecraft:wooden_axe": 1,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:oak_boat": 1,
+      "minecraft:stone_axe": 1,
+      "minecraft:oak_planks": 16,
+      "minecraft:bread": 99,
+      "minecraft:stone_pickaxe": 1,
+      "minecraft:wheat": 288
+    },
+    "minecraft:picked_up": {
+      "minecraft:cyan_bed": 2,
+      "minecraft:lime_bed": 1,
+      "minecraft:coal": 9,
+      "minecraft:hay_block": 32,
+      "minecraft:oak_log": 4,
+      "minecraft:stick": 5,
+      "minecraft:cobblestone": 25,
+      "minecraft:sand": 1,
+      "minecraft:composter": 1,
+      "minecraft:sugar_cane": 23,
+      "minecraft:crafting_table": 3,
+      "minecraft:andesite": 3
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 6,
+      "minecraft:time_since_rest": 6855,
+      "minecraft:walk_one_cm": 29766,
+      "minecraft:leave_game": 2,
+      "minecraft:walk_under_water_one_cm": 200,
+      "minecraft:damage_taken": 296,
+      "minecraft:play_time": 19740,
+      "minecraft:damage_dealt": 18,
+      "minecraft:jump": 345,
+      "minecraft:time_since_death": 6833,
+      "minecraft:drop": 2,
+      "minecraft:sprint_one_cm": 66082,
+      "minecraft:open_chest": 3,
+      "minecraft:sleep_in_bed": 1,
+      "minecraft:fall_one_cm": 7475,
+      "minecraft:total_world_time": 19740,
+      "minecraft:swim_one_cm": 3103,
+      "minecraft:fly_one_cm": 79356,
+      "minecraft:walk_on_water_one_cm": 2840,
+      "minecraft:crouch_one_cm": 360,
+      "minecraft:sneak_time": 93,
+      "minecraft:deaths": 1
+    }
+  },
+  "DataVersion": 4790
+}
